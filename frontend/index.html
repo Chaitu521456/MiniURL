@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MiniURL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>MiniURL</h1>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>🔗 URL Shortener</h2>
+
+      <input 
+        type="text" 
+        id="urlInput" 
+        placeholder="Enter your long URL here..."
+      >
+      <button onclick="shorten()">Shorten URL</button>
+      <p id="result"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>MiniURL</p>
+    <p>Open Source Project</p>
+    <p>
+      Project Code: 
+      <a href="https://github.com/your-username/your-repo" target="_blank">
+        GitHub Link
+      </a>
+    </p>
+  </footer>
+
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
